@@ -30,6 +30,8 @@
   $("#heroLocation").textContent = p.location;
   $("#heroHeadline").textContent = p.headline + " — " + p.status;
   $("#heroIg").href = p.instagramUrl;
+  const heroEmail = $("#heroEmail");
+  if (heroEmail && p.email) { heroEmail.href = "mailto:" + p.email; heroEmail.textContent = p.email; }
   $("#heroName").innerHTML =
     p.name.toUpperCase().split("").map((ch, i) => `<span class="letter" style="--i:${i}">${esc(ch)}</span>`).join("") +
     `<span class="letter name-dot" style="--i:${p.name.length}">.</span>`;
@@ -389,8 +391,16 @@
 
   /* ---------- kontak & footer ---------- */
   $("#kontakStatus").textContent = p.status;
-  $("#kontakIg").href = p.instagramUrl;
-  $("#kontakHandle").textContent = "@" + p.instagram + " · " + p.location;
+  const socialGrid = $("#socialGrid");
+  if (socialGrid && Array.isArray(p.contacts)) {
+    socialGrid.innerHTML = p.contacts.map((c) => `
+      <a class="social-card" href="${esc(c.url)}" ${c.url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener"'}>
+        <span class="social-name">${esc(c.label)}</span>
+        <span class="social-handle">${esc(c.handle)}</span>
+        <span class="social-arrow" aria-hidden="true">↗</span>
+      </a>`).join("");
+  }
+  $("#kontakHandle").textContent = p.location;
   $("#footerName").textContent = `${p.name}, ${p.degree}`;
 
   /* ---------- reveal on scroll ---------- */
