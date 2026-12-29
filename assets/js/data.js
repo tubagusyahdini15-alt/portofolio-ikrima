@@ -169,7 +169,7 @@ window.PORTFOLIO = {
       process:
         "Pengamatan langsung dan wawancara narasumber, dokumentasi foto dan video, lalu penyusunan naskah berita berdasarkan fakta, berkoordinasi dengan tim redaksi dan produksi.",
       result:
-        "15 liputan yang sudah tayang di kanal Banten TV — 7 berita, 2 Info Banten, dan 6 laporan khusus (Lipsus) — disusun dengan memperhatikan ketepatan informasi dan kaidah jurnalistik.",
+        "File yang disertakan merupakan hasil sebagian kecil dari liputan yang sudah tayang di kanal Banten TV — disusun dengan memperhatikan ketepatan informasi dan kaidah jurnalistik.",
     },
     {
       title: "Talking Head Banten TV",
