@@ -147,7 +147,7 @@
       (w, i) => `
       <button class="work-card" type="button" data-index="${i}" data-category="${esc(w.category)}" aria-label="Buka detail karya ${esc(w.title)}">
         <span class="work-visual" style="display:grid">
-          ${w.image ? `<img src="${esc(w.image)}" alt="${esc(w.title)}" loading="lazy" />` : `<span class="pattern pattern-${slug(w.category)}"></span><span class="work-slot-label">Dokumentasi menyusul</span>`}
+          ${w.image ? `<img src="${esc(w.image)}" alt="${esc(w.title)}" loading="lazy" style="object-position:${esc(w.imagePosition || "50% 50%")}" />` : `<span class="pattern pattern-${slug(w.category)}"></span><span class="work-slot-label">Dokumentasi menyusul</span>`}
           <span class="work-cat">${esc(w.category)}</span>
         </span>
         <span class="work-body" style="display:block">

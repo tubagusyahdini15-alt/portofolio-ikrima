@@ -177,7 +177,8 @@ window.PORTFOLIO = {
       outlet: "Banten TV",
       role: "Voice Over",
       year: "2026",
-      image: "",
+      image: "assets/img/talking-head.jpg",
+      imagePosition: "50% 30%",
       // Dua karya dalam satu kartu: isi url + label judul/topik tiap video.
       links: [
         { label: "Tonton: Cek Fakta Teh Botol Sosro", url: "https://www.instagram.com/reel/DfEvi8uT4sa/" },
