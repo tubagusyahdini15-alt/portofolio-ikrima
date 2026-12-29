@@ -480,3 +480,18 @@ body.loaded .hero-name .letter:hover { transform: translateY(-4%) rotate(-3deg) 
 .social-name { text-decoration: none; }
 .social-handle { text-decoration: none; font-size: .95rem; }
 .social-arrow { position: static; margin-left: auto; }
+
+/* kontak satu baris */
+.social-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  max-width: none; gap: .7rem;
+}
+.social-card { padding: .85rem .9rem; gap: .7rem; min-width: 0; }
+.social-icon { width: 40px; height: 40px; border-radius: 12px; }
+.social-icon svg { width: 21px; height: 21px; }
+.social-handle { font-size: .82rem; white-space: nowrap; }
+.social-arrow { display: none; }
+@media (max-width: 1100px) {
+  .social-grid { display: flex; overflow-x: auto; padding-bottom: .4rem; scrollbar-width: thin; }
+  .social-card { flex: 0 0 auto; }
+}
