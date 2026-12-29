@@ -28,7 +28,7 @@ window.PORTFOLIO = {
       "Terbuka untuk peluang di jurnalistik, voice over, konten digital, dan koordinasi produksi/acara.",
     instagram: "Ikriemaa_",
     instagramUrl: "https://instagram.com/Ikriemaa_",
-    photoUrl: "", // <- isi path/URL foto profil di sini
+    photoUrl: "assets/img/profile.jpg",
     photoAlt: "Foto profil Ikrima",
     location: "Banten, Indonesia",
   },
