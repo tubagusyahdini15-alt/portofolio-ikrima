@@ -36,7 +36,7 @@ window.PORTFOLIO = {
       { label: "Email", handle: "ikrima774@gmail.com", url: "mailto:ikrima774@gmail.com" },
       { label: "WhatsApp", handle: "+62 852-1337-4290", url: "https://wa.me/6285213374290" },
     ],
-    photoUrl: "assets/img/profile.jpg",
+    photoUrl: "assets/img/profile-2.jpg",
     photoAlt: "Foto profil Ikrima",
     location: "Banten, Indonesia",
   },
