@@ -367,3 +367,39 @@ body.loaded .hero-name .letter:hover { transform: translateY(-4%) rotate(-3deg) 
 
 .lb-links { display: flex; flex-wrap: wrap; gap: .6rem; }
 .btn[hidden] { display: none; }
+
+/* ---------- kartu pendidikan (highlight) ---------- */
+.education-card {
+  grid-column: 1 / -1; position: relative; overflow: hidden;
+  padding: 1.8rem 1.9rem;
+  background:
+    radial-gradient(90% 140% at 100% 0%, rgba(255,46,126,.38), transparent 55%),
+    linear-gradient(135deg, var(--burgundy-600), var(--burgundy-900) 75%);
+  border: 1px solid var(--signal);
+  box-shadow: 0 18px 44px rgba(255,46,126,.22);
+}
+.education-card::after {
+  content: ""; position: absolute; right: -70px; bottom: -90px;
+  width: 230px; height: 230px; border-radius: 50%;
+  border: 2px solid rgba(255,46,126,.35);
+  box-shadow: 0 0 0 26px rgba(255,46,126,.08), 0 0 0 58px rgba(255,46,126,.05);
+  pointer-events: none;
+}
+.education-badge {
+  position: absolute; top: 1.3rem; right: 1.5rem;
+  font: 900 2rem/1 var(--font-display); letter-spacing: .01em;
+  color: transparent; -webkit-text-stroke: 1.5px var(--signal-soft);
+  opacity: .9; pointer-events: none;
+}
+.education-card h3 { color: #fff; }
+.education-program {
+  font: 800 clamp(1.35rem, 2.6vw, 1.8rem)/1.25 var(--font-display);
+  color: #fff; max-width: 22ch; margin-bottom: .45rem;
+}
+.education-school { color: #f7ead9; font-size: 1.02rem; max-width: 42ch; }
+.education-year {
+  display: inline-block; margin-top: 1rem; padding: .38rem .95rem;
+  border-radius: 999px; background: var(--signal); color: #fff;
+  font: 700 .8rem var(--font-mono); letter-spacing: .12em; text-transform: uppercase;
+  box-shadow: 0 8px 22px rgba(255,46,126,.4);
+}

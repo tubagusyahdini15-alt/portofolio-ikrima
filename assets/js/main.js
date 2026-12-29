@@ -69,7 +69,11 @@
     .map((w) => `<span class="w${hotWords.has(w.toLowerCase()) ? " hot" : ""}">${esc(w)}</span>`)
     .join(" ");
   $("#bio").textContent = p.bio;
-  $("#education").textContent = p.education;
+  const edu = p.educationDetail || {};
+  $("#educationBadge").textContent = edu.degree || p.degree || "";
+  $("#educationProgram").textContent = edu.program || p.education || "";
+  $("#educationSchool").textContent = edu.school || "";
+  $("#educationYear").textContent = edu.year || "";
   $("#status").textContent = p.status;
   $("#photoName").textContent = `${p.name}, ${p.degree}`;
   $("#photoHandle").textContent = "@" + p.instagram;

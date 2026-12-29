@@ -18,6 +18,12 @@ window.PORTFOLIO = {
       "Saya turun ke lapangan untuk mendengar, mengolah fakta menjadi cerita, lalu menyampaikannya ke layar — dengan suara, tulisan, dan gambar yang jujur.",
     education:
       "Sarjana Komunikasi dan Penyiaran Islam (S.Sos.) — UIN Sultan Maulana Hasanuddin Banten, lulus 2026.",
+    educationDetail: {
+      degree: "S.Sos.",
+      program: "Sarjana Komunikasi dan Penyiaran Islam",
+      school: "Universitas Islam Negeri Sultan Maulana Hasanuddin Banten",
+      year: "Lulus 2026",
+    },
     status:
       "Terbuka untuk peluang di jurnalistik, voice over, konten digital, dan koordinasi produksi/acara.",
     instagram: "Ikriemaa_",
