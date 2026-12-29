@@ -143,8 +143,25 @@ window.PORTFOLIO = {
       outlet: "Banten TV",
       role: "Reporter",
       year: "2026",
-      image: "", // <- isi path/URL thumbnail karya
-      link: "", // <- isi URL video/berita yang sudah tayang
+      image: "https://i.ytimg.com/vi/tNMbZ9bPDJ4/hqdefault.jpg",
+      // 15 liputan terkelompok: Berita, Info Banten, dan Lipsus.
+      links: [
+        { group: "Berita", label: "DPRD Kab. Tangerang Setujui Raperda tentang Desa", url: "https://youtu.be/tNMbZ9bPDJ4" },
+        { group: "Berita", label: "DLHK Dorong Penghijauan dan Tertib Sampah lewat Korvei", url: "https://youtu.be/FXrKzADpHDk" },
+        { group: "Berita", label: "Pemprov Banten dan Industri Siapkan Tenaga Kerja Lokal", url: "https://youtu.be/kYfrObExxxU" },
+        { group: "Berita", label: "DPMPTSP Banten Fasilitasi Dialog Gubernur bersama Pelaku Industri", url: "https://youtu.be/lDRfGHJmDN8" },
+        { group: "Berita", label: "DPRD dan Pemkab Tangerang Sepakati APBD 2027 Rp9 Triliun", url: "https://youtu.be/kfimKH2vYXU" },
+        { group: "Berita", label: "UNTARA Wisuda 737 Lulusan pada Wisuda ke-VII 2026", url: "https://youtu.be/d-gAvV4pVwo" },
+        { group: "Berita", label: "Dwi Chandra Budiman Resmi Jabat Camat Sepatan Timur", url: "https://youtu.be/cLdmRvl_uEQ" },
+        { group: "Info Banten", label: "DPRD dan Pemkab Tangerang Sepakati APBD 2027 Rp9 Triliun", url: "https://youtu.be/8YIVDBYXsTI" },
+        { group: "Info Banten", label: "DPRD Kab. Serang Ikuti Ziarah dan Istighosah HUT ke-500", url: "https://youtu.be/F1DvQfz02O4" },
+        { group: "Lipsus", label: "UNTIRTA Kukuhkan 660 Wisudawan pada Wisuda Gelombang VII 2026", url: "https://youtu.be/YDrEkGkDZ5I" },
+        { group: "Lipsus", label: "Dies Natalis UNTIRTA ke-45: Transformasi menuju Kampus Berkelanjutan", url: "https://youtu.be/0nMHBAxralI" },
+        { group: "Lipsus", label: "BKN Dorong Transformasi ASN Kota Serang", url: "https://youtu.be/LgT2AIKrihw" },
+        { group: "Lipsus", label: "RSUD Kota Serang Jalani Reakreditasi LARS DHP", url: "https://youtu.be/VV-kjykp9ik" },
+        { group: "Lipsus", label: "Dindikbud Kota Serang Gelar Pawai dan Kreasi Panjang Mulud 1448 H", url: "https://youtu.be/FPLjUO5LTwU" },
+        { group: "Lipsus", label: "Dindikbud Kota Serang Gelar Festival Tunas Bahasa Ibu 2026", url: "https://youtu.be/44JGIkxqRYg" },
+      ],
       description:
         "Liputan berita lapangan untuk Banten TV: turun langsung ke lokasi peristiwa, menggali keterangan narasumber, dan mengolahnya menjadi materi pemberitaan yang sistematis dan informatif.",
       context:
@@ -152,7 +169,7 @@ window.PORTFOLIO = {
       process:
         "Pengamatan langsung dan wawancara narasumber, dokumentasi foto dan video, lalu penyusunan naskah berita berdasarkan fakta, berkoordinasi dengan tim redaksi dan produksi.",
       result:
-        "Materi berita untuk kebutuhan produksi dan penyiaran Banten TV, disusun dengan memperhatikan ketepatan informasi dan kaidah jurnalistik.",
+        "15 liputan yang sudah tayang di kanal Banten TV — 7 berita, 2 Info Banten, dan 6 laporan khusus (Lipsus) — disusun dengan memperhatikan ketepatan informasi dan kaidah jurnalistik.",
     },
     {
       title: "Talking Head Banten TV",

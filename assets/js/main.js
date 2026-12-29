@@ -246,13 +246,25 @@
       if (old) old.replaceWith(box); else $(".lb-actions").prepend(box);
     }
     box.innerHTML = "";
+    const grouped = links.some((l) => l.group);
+    box.classList.toggle("is-grouped", grouped);
+    let lastGroup = null;
     links.forEach((l, i) => {
+      if (grouped && l.group !== lastGroup) {
+        lastGroup = l.group;
+        const h = document.createElement("span");
+        h.className = "lb-group";
+        h.textContent = `${l.group} · ${links.filter((x) => x.group === l.group).length} video`;
+        box.appendChild(h);
+      }
       const a = document.createElement("a");
-      a.className = "btn btn-primary";
+      a.className = "btn btn-primary" + (grouped ? " lb-video" : "");
       a.href = l.url;
       a.target = "_blank";
       a.rel = "noopener";
-      a.textContent = `${l.label || (links.length > 1 ? `Tonton karya ${i + 1}` : "Lihat karya asli")} ↗`;
+      a.textContent = grouped
+        ? `▶ ${l.label}`
+        : `${l.label || (links.length > 1 ? `Tonton karya ${i + 1}` : "Lihat karya asli")} ↗`;
       box.appendChild(a);
     });
     lightbox.hidden = false;

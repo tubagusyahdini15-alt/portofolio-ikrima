@@ -406,3 +406,18 @@ body.loaded .hero-name .letter:hover { transform: translateY(-4%) rotate(-3deg) 
 
 .profil-cards .mini-card { height: 100%; }
 @media (max-width: 900px) { .profil-cards { grid-template-columns: 1fr; } }
+
+/* daftar video terkelompok di lightbox */
+.lb-links.is-grouped { flex-direction: column; align-items: stretch; width: 100%; gap: .45rem; }
+.lb-group {
+  font: 700 .72rem var(--font-mono); letter-spacing: .22em; text-transform: uppercase;
+  color: var(--signal-soft); margin-top: .9rem;
+}
+.lb-group:first-child { margin-top: 0; }
+.lb-video {
+  justify-content: flex-start; text-align: left; border-radius: 14px;
+  padding: .7rem 1rem; font-size: .92rem; line-height: 1.35;
+}
+.lb-actions:has(.is-grouped) { flex-direction: column; align-items: stretch; }
+.lb-actions:has(.is-grouped) .lb-nav { align-self: flex-end; }
+.lightbox-card { max-height: 88vh; overflow-y: auto; }
