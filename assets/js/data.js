@@ -252,6 +252,12 @@ window.PORTFOLIO = {
         { src: "assets/img/daan-mogot/day0-7.jpg", caption: "Koordinasi persiapan wardrobe bersama tim" },
         { src: "assets/img/daan-mogot/day0-8.jpg", caption: "Menyiapkan perlengkapan kostum dan sepatu talent" },
         { src: "assets/img/daan-mogot/day0-9.jpg", caption: "Membantu talent memasang perlengkapan kostum" },
+        { src: "assets/img/daan-mogot/produksi-1.jpg", caption: "Menata rambut talent sebelum syuting" },
+        { src: "assets/img/daan-mogot/produksi-2.jpg", caption: "Menyiapkan kostum talent di lokasi luar ruang" },
+        { src: "assets/img/daan-mogot/produksi-3.jpg", caption: "Sentuhan akhir sebelum adegan makam" },
+        { src: "assets/img/daan-mogot/produksi-4.jpg", caption: "Merapikan kerah seragam talent" },
+        { src: "assets/img/daan-mogot/produksi-5.jpg", caption: "Bersama tim produksi dan para talent" },
+        { src: "assets/img/daan-mogot/produksi-6.jpg", caption: "Sentuhan akhir kostum adegan pertempuran" },
       ],
       links: [
         { label: "Tonton Trailer", url: "" },
