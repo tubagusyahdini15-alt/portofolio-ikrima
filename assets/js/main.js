@@ -237,7 +237,7 @@
     const links = (Array.isArray(w.links) ? w.links : [])
       .filter((l) => l && l.url)
       .concat(w.link ? [{ label: "Lihat karya asli", url: w.link }] : []);
-    $("#lbNote").textContent = w.image || links.length ? "" : "Dokumentasi visual menyusul — slot ini siap diisi foto/video asli lewat data.js.";
+    $("#lbNote").textContent = w.image || links.length || (w.images && w.images.length) ? "" : "Dokumentasi visual menyusul — slot ini siap diisi foto/video asli lewat data.js.";
     let box = $("#lbLinks");
     if (!box) { // jaga-jaga bila index.html lama masih ter-cache
       box = document.createElement("span");
@@ -267,10 +267,46 @@
         : `${l.label || (links.length > 1 ? `Tonton karya ${i + 1}` : "Lihat karya asli")} ↗`;
       box.appendChild(a);
     });
+    // galeri dokumentasi
+    const photos = Array.isArray(w.images) ? w.images.filter((im) => im && im.src) : [];
+    const gal = $("#lbGallery"), grid = $("#lbGalleryGrid");
+    if (gal && grid) {
+      gal.hidden = !photos.length;
+      grid.innerHTML = "";
+      photos.forEach((im, i) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "lb-thumb";
+        b.setAttribute("aria-label", `Perbesar foto ${i + 1}${im.caption ? ": " + im.caption : ""}`);
+        const img = document.createElement("img");
+        img.src = im.src; img.alt = im.caption || w.title; img.loading = "lazy";
+        b.appendChild(img);
+        b.addEventListener("click", () => openPhoto(photos, i));
+        grid.appendChild(b);
+      });
+    }
     lightbox.hidden = false;
     document.body.style.overflow = "hidden";
     $(".lightbox-close").focus();
   };
+  /* penampil foto galeri */
+  const viewer = $("#photoViewer");
+  let pvPhotos = [], pvIndex = 0;
+  const showPhoto = () => {
+    const im = pvPhotos[pvIndex]; if (!im) return;
+    $("#pvImg").src = im.src;
+    $("#pvImg").alt = im.caption || "";
+    $("#pvCaption").textContent = im.caption || "";
+    $("#pvCount").textContent = `${pvIndex + 1} / ${pvPhotos.length}`;
+  };
+  const openPhoto = (photos, i) => { pvPhotos = photos; pvIndex = i; showPhoto(); viewer.hidden = false; $("#pvClose").focus(); };
+  const closePhoto = () => { viewer.hidden = true; };
+  const stepPhoto = (d) => { pvIndex = (pvIndex + d + pvPhotos.length) % pvPhotos.length; showPhoto(); };
+  if (viewer) {
+    $("#pvClose").addEventListener("click", closePhoto);
+    $("#pvPrev").addEventListener("click", () => stepPhoto(-1));
+    $("#pvNext").addEventListener("click", () => stepPhoto(1));
+    viewer.addEventListener("click", (e) => { if (e.target === viewer) closePhoto(); });
+  }
   const closeLightbox = () => {
     const card = $(".lightbox-card");
     card.classList.add("closing");
@@ -287,6 +323,12 @@
   $("#lbPrev").addEventListener("click", () => openLightbox((currentWork - 1 + D.works.length) % D.works.length));
   $("#lbNext").addEventListener("click", () => openLightbox((currentWork + 1) % D.works.length));
   document.addEventListener("keydown", (e) => {
+    if (viewer && !viewer.hidden) {
+      if (e.key === "Escape") closePhoto();
+      if (e.key === "ArrowLeft") stepPhoto(-1);
+      if (e.key === "ArrowRight") stepPhoto(1);
+      return;
+    }
     if (lightbox.hidden) return;
     if (e.key === "Escape") closeLightbox();
     if (e.key === "ArrowLeft") $("#lbPrev").click();

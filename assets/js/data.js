@@ -221,8 +221,11 @@ window.PORTFOLIO = {
       outlet: "Festival Film Banten",
       role: "Koordinator Talent",
       year: "2026",
-      image: "",
-      link: "",
+      image: "", // <- foto terkuat jadi thumbnail kartu
+      images: [], // <- galeri: [{ src: "assets/img/...", caption: "..." }, ...] ideal 6-9 foto
+      links: [
+        { label: "Tonton Aftermovie", url: "" },
+      ],
       description:
         "Mengordinasikan kelompok tari pengisi acara Festival Film Banten 2026 — komunikasi, jadwal, kesiapan, dan urutan penampilan selama festival berlangsung.",
       context:
@@ -238,8 +241,12 @@ window.PORTFOLIO = {
       outlet: "Produksi Film Daan Mogot",
       role: "Wardrobe",
       year: "2026",
-      image: "",
-      link: "",
+      image: "", // <- foto terkuat jadi thumbnail kartu
+      images: [], // <- galeri: [{ src: "assets/img/...", caption: "..." }, ...] ideal 6-9 foto
+      links: [
+        { label: "Tonton Trailer", url: "" },
+        { label: "Tonton Filmnya", url: "" },
+      ],
       description:
         "Menyiapkan dan mengelola kebutuhan busana talent selama proses produksi film Daan Mogot, berkoordinasi dengan talent dan tim produksi.",
       context:
