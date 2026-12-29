@@ -229,10 +229,15 @@ window.PORTFOLIO = {
       outlet: "Festival Film Banten",
       role: "Koordinator Talent",
       year: "2026",
-      image: "", // <- foto terkuat jadi thumbnail kartu
-      images: [], // <- galeri: [{ src: "assets/img/...", caption: "..." }, ...] ideal 6-9 foto
+      image: "assets/img/festival-film-banten/festival-1.jpg",
+      imagePosition: "50% 35%",
+      images: [
+        { src: "assets/img/festival-film-banten/festival-1.jpg", caption: "Mengordinasikan kelompok tari pengisi acara" },
+        { src: "assets/img/festival-film-banten/festival-2.jpg", caption: "Briefing penari sebelum tampil" },
+        { src: "assets/img/festival-film-banten/festival-3.jpg", caption: "Menyiapkan talent di belakang panggung" },
+      ],
       links: [
-        { label: "Tonton Aftermovie", url: "" },
+        { label: "Tonton Aftermovie", url: "https://www.instagram.com/reel/DgaIDJNMquy/" },
       ],
       description:
         "Mengordinasikan kelompok tari pengisi acara Festival Film Banten 2026 — komunikasi, jadwal, kesiapan, dan urutan penampilan selama festival berlangsung.",
