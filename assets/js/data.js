@@ -199,8 +199,13 @@ window.PORTFOLIO = {
       outlet: "AMH WO Organizer",
       role: "Content Creator",
       year: "2026",
-      image: "",
-      link: "",
+      image: "assets/img/amh-wo.jpg",
+      imagePosition: "50% 35%",
+      links: [
+        { label: "Tonton: Wedding Organizer Starter Pack", url: "https://www.instagram.com/reel/DgjcC_IsVFq/" },
+        { label: "Tonton: Testimoni Wedding Eka & Zakky", url: "https://www.instagram.com/reel/DgRL3ROM4WK/" },
+        { label: "Tonton: The Wedding of Eka & Zakky", url: "https://www.instagram.com/reel/DgUZ7ttsofl/" },
+      ],
       description:
         "Konten digital untuk publikasi dan komunikasi media sosial AMH WO Organizer, dari pengembangan ide sampai materi siap unggah.",
       context:
@@ -208,24 +213,41 @@ window.PORTFOLIO = {
       process:
         "Pengembangan ide dan konsep konten, desain visual dengan Canva, dan penyuntingan video dengan CapCut menjadi konten yang terstruktur.",
       result:
-        "Materi konten siap publikasi untuk media sosial AMH WO Organizer.",
+        "Tiga konten Reels yang sudah tayang di Instagram AMH Wedding Organizer, dari konten hiburan tim sampai testimoni dan dokumentasi pernikahan klien.",
     },
     {
-      title: "Dokumentasi Produksi & Acara",
+      title: "Festival Film Banten 2026",
       category: "Produksi & Acara",
-      outlet: "Kremov Picture / Festival Film Banten",
-      role: "Kru Produksi & Koordinator Talent",
+      outlet: "Festival Film Banten",
+      role: "Koordinator Talent",
       year: "2026",
       image: "",
       link: "",
       description:
-        "Di balik layar produksi audiovisual bersama Kremov Picture, wardrobe film Daan Mogot, dan koordinasi talent Festival Film Banten 2026.",
+        "Mengordinasikan kelompok tari pengisi acara Festival Film Banten 2026 — komunikasi, jadwal, kesiapan, dan urutan penampilan selama festival berlangsung.",
       context:
-        "Produksi dan acara yang membutuhkan kesiapan talent, busana, jadwal, dan koordinasi tim yang rapi.",
+        "Acara festival yang membutuhkan talent pengisi acara siap tampil tepat waktu sesuai susunan acara.",
       process:
-        "Mendukung kebutuhan produksi sesuai pembagian tugas, menyiapkan busana talent selama syuting, serta mengoordinasikan komunikasi dan kesiapan kelompok tari pengisi acara.",
+        "Mengordinasikan komunikasi dengan kelompok tari, memastikan jadwal dan kesiapan mereka, serta mengatur urutan penampilan selama festival.",
       result:
-        "Produksi dan penampilan acara berjalan sesuai susunan acara dengan talent yang siap tampil.",
+        "Penampilan kelompok tari berjalan sesuai susunan acara dengan talent yang siap tampil.",
+    },
+    {
+      title: "Film Daan Mogot",
+      category: "Produksi & Acara",
+      outlet: "Produksi Film Daan Mogot",
+      role: "Wardrobe",
+      year: "2026",
+      image: "",
+      link: "",
+      description:
+        "Menyiapkan dan mengelola kebutuhan busana talent selama proses produksi film Daan Mogot, berkoordinasi dengan talent dan tim produksi.",
+      context:
+        "Produksi film yang membutuhkan busana talent siap dan sesuai kebutuhan setiap adegan.",
+      process:
+        "Menyiapkan busana talent sebelum syuting dan mengelolanya selama produksi, berkoordinasi dengan talent serta tim produksi.",
+      result:
+        "Kebutuhan wardrobe talent terpenuhi selama proses produksi film berlangsung.",
     },
   ],
 
