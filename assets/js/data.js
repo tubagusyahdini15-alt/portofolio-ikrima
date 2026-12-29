@@ -260,8 +260,8 @@ window.PORTFOLIO = {
         { src: "assets/img/daan-mogot/produksi-6.jpg", caption: "Sentuhan akhir kostum adegan pertempuran" },
       ],
       links: [
-        { label: "Tonton Trailer", url: "" },
-        { label: "Tonton Filmnya", url: "" },
+        { label: "Tonton Trailer", url: "https://youtu.be/AssxUkZG67o" },
+        { label: "Tonton Filmnya", url: "https://youtu.be/nsTN2K7KCRY" },
       ],
       description:
         "Menyiapkan dan mengelola kebutuhan busana talent selama proses produksi film Daan Mogot, berkoordinasi dengan talent dan tim produksi.",
