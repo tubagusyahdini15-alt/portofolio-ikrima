@@ -364,3 +364,6 @@ body.loaded .hero-name .letter:hover { transform: translateY(-4%) rotate(-3deg) 
   .ticker-track { animation: none; }
   .statement .w { opacity: 1; }
 }
+
+.lb-links { display: flex; flex-wrap: wrap; gap: .6rem; }
+.btn[hidden] { display: none; }

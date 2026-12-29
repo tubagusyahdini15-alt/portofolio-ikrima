@@ -3,7 +3,8 @@
    Semua isi website ada di file ini. Edit teks di sini,
    simpan, refresh browser — tampilan langsung berubah.
    Foto: isi photoUrl dengan path/URL foto, mis. "assets/img/ikrima.jpg"
-   Karya: isi image dengan path/URL gambar dan link dengan URL karya.
+   Karya: isi image dengan path/URL gambar; link untuk satu URL karya,
+   atau links: [{ label, url }, ...] bila satu kartu punya beberapa karya.
    ============================================================ */
 
 window.PORTFOLIO = {
@@ -154,7 +155,11 @@ window.PORTFOLIO = {
       role: "Voice Over",
       year: "2026",
       image: "",
-      link: "",
+      // Dua karya dalam satu kartu: isi url + label judul/topik tiap video.
+      links: [
+        { label: "Tonton karya 1", url: "" },
+        { label: "Tonton karya 2", url: "" },
+      ],
       description:
         "Pengisian suara untuk konten Talking Head Banten TV yang dipublikasikan melalui media sosial.",
       context:

@@ -230,9 +230,21 @@
     $("#lbContext").textContent = w.context;
     $("#lbProcess").textContent = w.process;
     $("#lbResult").textContent = w.result;
-    $("#lbNote").textContent = w.image || w.link ? "" : "Dokumentasi visual menyusul — slot ini siap diisi foto/video asli lewat data.js.";
-    const link = $("#lbLink");
-    if (w.link) { link.href = w.link; link.hidden = false; } else { link.hidden = true; }
+    const links = (Array.isArray(w.links) ? w.links : [])
+      .filter((l) => l && l.url)
+      .concat(w.link ? [{ label: "Lihat karya asli", url: w.link }] : []);
+    $("#lbNote").textContent = w.image || links.length ? "" : "Dokumentasi visual menyusul — slot ini siap diisi foto/video asli lewat data.js.";
+    const box = $("#lbLinks");
+    box.innerHTML = "";
+    links.forEach((l, i) => {
+      const a = document.createElement("a");
+      a.className = "btn btn-primary";
+      a.href = l.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = `${l.label || (links.length > 1 ? `Tonton karya ${i + 1}` : "Lihat karya asli")} ↗`;
+      box.appendChild(a);
+    });
     lightbox.hidden = false;
     document.body.style.overflow = "hidden";
     $(".lightbox-close").focus();
