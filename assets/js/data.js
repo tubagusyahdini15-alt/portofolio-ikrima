@@ -241,8 +241,18 @@ window.PORTFOLIO = {
       outlet: "Produksi Film Daan Mogot",
       role: "Wardrobe",
       year: "2026",
-      image: "", // <- foto terkuat jadi thumbnail kartu
-      images: [], // <- galeri: [{ src: "assets/img/...", caption: "..." }, ...] ideal 6-9 foto
+      image: "assets/img/daan-mogot/day0-1.jpg",
+      images: [
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-1.jpg", caption: "Memastikan kostum talent rapi sebelum syuting" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-2.jpg", caption: "Touch-up talent di lokasi" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-3.jpg", caption: "Menyesuaikan detail kostum talent" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-4.jpg", caption: "Persiapan talent bersama tim produksi" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-5.jpg", caption: "Menata rambut talent sebelum adegan" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-6.jpg", caption: "Menyiapkan kostum talent di lokasi luar ruang" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-7.jpg", caption: "Koordinasi persiapan wardrobe bersama tim" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-8.jpg", caption: "Menyiapkan perlengkapan kostum dan sepatu talent" },
+        { group: "Day 0", src: "assets/img/daan-mogot/day0-9.jpg", caption: "Membantu talent memasang perlengkapan kostum" },
+      ],
       links: [
         { label: "Tonton Trailer", url: "" },
         { label: "Tonton Filmnya", url: "" },

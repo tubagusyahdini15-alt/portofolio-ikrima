@@ -273,7 +273,27 @@
     if (gal && grid) {
       gal.hidden = !photos.length;
       grid.innerHTML = "";
-      photos.forEach((im, i) => {
+      const groups = [...new Set(photos.map((im) => im.group).filter(Boolean))];
+      const filters = $("#lbGalleryFilters");
+      if (filters) {
+        filters.innerHTML = "";
+        filters.hidden = groups.length < 2;
+        ["Semua", ...groups].forEach((g, gi) => {
+          const chip = document.createElement("button");
+          chip.type = "button";
+          chip.className = "chip" + (gi === 0 ? " is-active" : "");
+          chip.textContent = g;
+          chip.addEventListener("click", () => {
+            filters.querySelectorAll(".chip").forEach((c) => c.classList.remove("is-active"));
+            chip.classList.add("is-active");
+            grid.querySelectorAll(".lb-day").forEach((sec) => {
+              sec.hidden = g !== "Semua" && sec.dataset.group !== g;
+            });
+          });
+          filters.appendChild(chip);
+        });
+      }
+      const makeThumb = (im, i) => {
         const b = document.createElement("button");
         b.type = "button"; b.className = "lb-thumb";
         b.setAttribute("aria-label", `Perbesar foto ${i + 1}${im.caption ? ": " + im.caption : ""}`);
@@ -281,8 +301,27 @@
         img.src = im.src; img.alt = im.caption || w.title; img.loading = "lazy";
         b.appendChild(img);
         b.addEventListener("click", () => openPhoto(photos, i));
-        grid.appendChild(b);
-      });
+        return b;
+      };
+      if (groups.length) {
+        groups.forEach((g) => {
+          const sec = document.createElement("section");
+          sec.className = "lb-day"; sec.dataset.group = g;
+          const h = document.createElement("h5");
+          h.className = "lb-day-title";
+          h.textContent = `${g} · ${photos.filter((im) => im.group === g).length} foto`;
+          const row = document.createElement("div");
+          row.className = "lb-gallery-grid";
+          photos.forEach((im, i) => { if (im.group === g) row.appendChild(makeThumb(im, i)); });
+          sec.append(h, row);
+          grid.appendChild(sec);
+        });
+      } else {
+        const row = document.createElement("div");
+        row.className = "lb-gallery-grid";
+        photos.forEach((im, i) => row.appendChild(makeThumb(im, i)));
+        grid.appendChild(row);
+      }
     }
     lightbox.hidden = false;
     document.body.style.overflow = "hidden";
@@ -295,7 +334,7 @@
     const im = pvPhotos[pvIndex]; if (!im) return;
     $("#pvImg").src = im.src;
     $("#pvImg").alt = im.caption || "";
-    $("#pvCaption").textContent = im.caption || "";
+    $("#pvCaption").textContent = [im.group, im.caption].filter(Boolean).join(" — ");
     $("#pvCount").textContent = `${pvIndex + 1} / ${pvPhotos.length}`;
   };
   const openPhoto = (photos, i) => { pvPhotos = photos; pvIndex = i; showPhoto(); viewer.hidden = false; $("#pvClose").focus(); };

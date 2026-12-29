@@ -441,3 +441,10 @@ body.loaded .hero-name .letter:hover { transform: translateY(-4%) rotate(-3deg) 
 .photo-viewer-close { position: absolute; top: 1.2rem; right: 1.4rem; color: #fff; font-size: 1.3rem; }
 .photo-viewer-prev { position: absolute; left: 1.2rem; top: 50%; transform: translateY(-50%); }
 .photo-viewer-next { position: absolute; right: 1.2rem; top: 50%; transform: translateY(-50%); }
+
+.lb-gallery-filters { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.lb-gallery-filters[hidden] { display: none; }
+.lb-gallery-filters .chip { padding: .45rem 1rem; font-size: .85rem; }
+.lb-day { margin-bottom: 1.4rem; }
+.lb-day[hidden] { display: none; }
+.lb-day-title { font: 700 .78rem var(--font-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--signal-soft); margin-bottom: .7rem; }
