@@ -234,7 +234,13 @@
       .filter((l) => l && l.url)
       .concat(w.link ? [{ label: "Lihat karya asli", url: w.link }] : []);
     $("#lbNote").textContent = w.image || links.length ? "" : "Dokumentasi visual menyusul — slot ini siap diisi foto/video asli lewat data.js.";
-    const box = $("#lbLinks");
+    let box = $("#lbLinks");
+    if (!box) { // jaga-jaga bila index.html lama masih ter-cache
+      box = document.createElement("span");
+      box.className = "lb-links"; box.id = "lbLinks";
+      const old = $("#lbLink");
+      if (old) old.replaceWith(box); else $(".lb-actions").prepend(box);
+    }
     box.innerHTML = "";
     links.forEach((l, i) => {
       const a = document.createElement("a");
