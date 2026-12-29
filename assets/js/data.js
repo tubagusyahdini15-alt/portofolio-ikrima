@@ -157,8 +157,8 @@ window.PORTFOLIO = {
       image: "",
       // Dua karya dalam satu kartu: isi url + label judul/topik tiap video.
       links: [
-        { label: "Tonton karya 1", url: "" },
-        { label: "Tonton karya 2", url: "" },
+        { label: "Tonton: Cek Fakta Teh Botol Sosro", url: "https://www.instagram.com/reel/DfEvi8uT4sa/" },
+        { label: "Tonton: Cek Fakta Pindah Instansi ASN", url: "https://www.instagram.com/reel/DgjfhmxxwLR/" },
       ],
       description:
         "Pengisian suara untuk konten Talking Head Banten TV yang dipublikasikan melalui media sosial.",
