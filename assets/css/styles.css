@@ -461,3 +461,22 @@ body.loaded .hero-name .letter:hover { transform: translateY(-4%) rotate(-3deg) 
 .social-name { font: 700 .7rem var(--font-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--signal-soft); }
 .social-handle { font-weight: 700; overflow-wrap: anywhere; }
 .social-arrow { position: absolute; top: .9rem; right: 1.1rem; color: var(--signal); }
+
+/* kartu sosial berikon */
+.social-card {
+  display: flex; align-items: center; gap: .9rem; text-decoration: none;
+  padding: 1rem 1.1rem; border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255,77,141,.10), rgba(255,255,255,.02));
+}
+.social-card:hover { background: linear-gradient(145deg, rgba(255,77,141,.20), rgba(255,255,255,.04)); }
+.social-icon {
+  flex: 0 0 auto; width: 46px; height: 46px; border-radius: 14px;
+  display: grid; place-items: center; color: #fff;
+  background: linear-gradient(145deg, var(--signal), #8e1e4f);
+  box-shadow: 0 8px 20px rgba(255,77,141,.28);
+}
+.social-icon svg { width: 24px; height: 24px; }
+.social-text { display: grid; gap: .15rem; min-width: 0; }
+.social-name { text-decoration: none; }
+.social-handle { text-decoration: none; font-size: .95rem; }
+.social-arrow { position: static; margin-left: auto; }
